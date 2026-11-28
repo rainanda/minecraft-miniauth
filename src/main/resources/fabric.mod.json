@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "miniauth",
+  "version": "${version}",
+  "name": "MiniAuth",
+  "description": "Login/register berbasis username untuk server offline-mode. Server-side only, GUI password lewat anvil.",
+  "authors": ["Server Owner"],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "server": ["com.example.miniauth.MiniAuthMod"]
+  },
+  "mixins": ["miniauth.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
